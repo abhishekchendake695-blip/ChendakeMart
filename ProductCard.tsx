@@ -1,5 +1,6 @@
 import chilli from './chilli.jpg';
-import { MessageCircle, ShoppingCart } from 'lucide-react';
+import { ShoppingCart } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import { canOrder, useCart } from './Cart';
 import { useToast } from './Toast';
@@ -29,7 +30,7 @@ export function ProductCard({ product: p }: { product: Product }) {
               <ShoppingCart size={16} /> Add
             </button>
             <Link className="btn wa" to={`/checkout?product=${p.id}&qty=${p.min_order_kg}`}>
-              <MessageCircle size={16} /> WhatsApp
+              <FaWhatsapp size={19} /> WhatsApp
             </Link>
           </div>
         ) : (

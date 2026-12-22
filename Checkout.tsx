@@ -1,4 +1,4 @@
-import { MessageCircle } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { canOrder, clampQty, useCart } from './Cart';
@@ -101,7 +101,7 @@ export default function Checkout() {
           </p>
         )}
         <button className="btn wa wide">
-          <MessageCircle size={16} /> Confirm on WhatsApp
+          <FaWhatsapp size={19} /> Confirm on WhatsApp
         </button>
       </form>
       <aside className="panel">

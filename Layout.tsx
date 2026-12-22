@@ -1,5 +1,6 @@
 import favicon from './favicon.svg';
-import { Home, LayoutGrid, Leaf, Menu, Store, MessageCircle, Moon, Search, ShoppingCart, Sun, X } from 'lucide-react';
+import { Home, LayoutGrid, Leaf, Menu, Store, Moon, Search, ShoppingCart, Sun, X } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { useEffect, useState, type FormEvent } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useCart } from './Cart';
@@ -116,11 +117,12 @@ export function Layout() {
         <NavLink to="/" end><Home size={21} />Home</NavLink>
         <NavLink to="/shop"><Store size={21} />Shop</NavLink>
         <NavLink to="/cart"><ShoppingCart size={21} />Cart ({items.length})</NavLink>
-        <a href={waLink('Hello ChendakeMart, I want to place an order.')} target="_blank" rel="noreferrer"><MessageCircle size={21} />WhatsApp</a>
+        <a className="dock-wa" href={waLink('Hello ChendakeMart, I want to place an order.')} target="_blank" rel="noreferrer"><FaWhatsapp size={22} />WhatsApp</a>
       </div>
 
       <a className="fab" href={waLink('Hello ChendakeMart, I want to place an order.')} target="_blank" rel="noreferrer" aria-label="Order on WhatsApp">
-        <MessageCircle />
+        <FaWhatsapp size={28} />
+        <span>Order on WhatsApp</span>
       </a>
 
       <footer>

@@ -1,5 +1,5 @@
 import chilli from './chilli.jpg';
-import { MessageCircle } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useCatalog } from './Catalog';
@@ -32,7 +32,7 @@ export function Contact() {
     <Page title="Contact Us">
       <p>The quickest way to reach us is WhatsApp.</p>
       <a className="btn wa" href={waLink('Hello ChendakeMart, I have a question.')} target="_blank" rel="noreferrer">
-        <MessageCircle size={16} /> Chat on WhatsApp
+        <FaWhatsapp size={19} /> Chat on WhatsApp
       </a>
       {settings.farm_address && <p><b>Farm address:</b> {settings.farm_address}</p>}
     </Page>

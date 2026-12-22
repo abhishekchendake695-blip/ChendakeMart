@@ -129,3 +129,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body *{max-height:999999px}
 header{background:var(--bg);backdrop-filter:none}
 main div.hero-in.wrap{padding-block:40px 70px}
+
+/* ---------- WhatsApp buttons ---------- */
+.btn.wa,.btn.glass{white-space:nowrap}
+.btn.wa{background:linear-gradient(135deg,#1c9e52,#0f7a43);font-weight:600;box-shadow:0 8px 18px #0f7a4340}
+.btn.glass{background:#fff;border-color:#fff;color:#0f7a43!important;font-weight:600}
+.btn.glass svg{color:#1faf5a}
+.btn svg{flex:none}
+.fab{width:auto;height:56px;border-radius:99px;display:flex;align-items:center;gap:10px;padding:0 22px 0 18px;background:linear-gradient(135deg,#25b962,#128c4b);border:2px solid #ffffff55;box-shadow:0 10px 28px #0006;font-weight:600}
+.fab span{white-space:nowrap}
+.dock .dock-wa{color:#1faf5a;font-weight:600}
+@media(max-width:860px){.fab{display:none}}

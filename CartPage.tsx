@@ -1,5 +1,6 @@
 import chilli from './chilli.jpg';
-import { MessageCircle, Trash2 } from 'lucide-react';
+import { Trash2 } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import { useCart } from './Cart';
 import { useCatalog } from './Catalog';
@@ -48,7 +49,7 @@ export default function CartPage() {
       ))}
       <p className="total">Total: {total === null ? 'Confirmed on WhatsApp' : money(total)}</p>
       <Link className="btn wa wide" to="/checkout">
-        <MessageCircle size={16} /> Checkout &amp; order on WhatsApp
+        <FaWhatsapp size={19} /> Checkout &amp; order on WhatsApp
       </Link>
     </section>
   );

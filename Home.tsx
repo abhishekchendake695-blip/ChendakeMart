@@ -1,5 +1,6 @@
 import chilli from './chilli.jpg';
-import { ArrowRight, CheckCircle2, Leaf, MessageCircle, PackagePlus, Sprout, Truck, Wheat, ShoppingBasket } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Leaf, PackagePlus, Sprout, Truck, Wheat, ShoppingBasket } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ProductGrid } from './ProductCard';
@@ -47,7 +48,7 @@ export default function Home() {
             <div className="row">
               <Link className="btn lime" to="/shop">Shop Now <ArrowRight size={17} /></Link>
               <a className="btn glass" href={waLink('Hello ChendakeMart, I want to order fresh green chillies.')} target="_blank" rel="noreferrer">
-                <MessageCircle size={17} /> Order on WhatsApp
+                <FaWhatsapp size={19} /> Order on WhatsApp
               </a>
             </div>
           </div>
@@ -116,7 +117,7 @@ export default function Home() {
         <h2>Customer Reviews</h2>
         <p className="lead">Ordered from us? Tell us how it was.</p>
         <a className="btn wa" href={waLink('My feedback for ChendakeMart: ')} target="_blank" rel="noreferrer">
-          <MessageCircle size={16} /> Share feedback on WhatsApp
+          <FaWhatsapp size={19} /> Share feedback on WhatsApp
         </a>
       </section>
 

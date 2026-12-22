@@ -122,3 +122,10 @@ footer{background:#062a19;color:#cfe3d5}footer .logo,footer h4{color:#fff}
 .hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:32px;border:6px solid #ffffff26;box-shadow:0 30px 60px #0007}
 .hero-in{padding:40px 0 64px}.c1{top:-16px;left:-12px}.c2{bottom:-16px;right:-6px}
 @media(max-width:860px){.hero-in{padding:34px 0 70px}.c2{bottom:-14px}}
+
+/* ---------- phone fixes ---------- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* stops Android Chrome from enlarging random text in "Desktop site" mode */
+body *{max-height:999999px}
+header{background:var(--bg);backdrop-filter:none}
+main div.hero-in.wrap{padding-block:40px 70px}

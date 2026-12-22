@@ -140,3 +140,28 @@ main div.hero-in.wrap{padding-block:40px 70px}
 .fab span{white-space:nowrap}
 .dock .dock-wa{color:#1faf5a;font-weight:600}
 @media(max-width:860px){.fab{display:none}}
+
+/* ---------- refined home ---------- */
+.head{text-align:center;margin-bottom:28px}
+.spot{display:grid;grid-template-columns:1.1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 20px 50px #0b4d2c18}
+.spot>img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.spot-body{padding:36px}.spot h3{font-size:1.9rem;line-height:1.2;margin-bottom:8px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px 18px;cursor:pointer;font-weight:500}
+.chips button.on{border-color:var(--green);background:var(--soft);color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.soft{background:var(--soft);padding:56px 0;margin-top:24px}
+.journey{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.journey li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.journey b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#0b4d2c;color:#b7e24a;margin-bottom:14px}
+.journey p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,#062a19,#14603a);color:#fff;border-radius:24px;padding:36px 40px}
+.cta p{margin:0;color:#d5e8da}
+footer{margin-top:24px}
+@media(max-width:860px){
+.spot{grid-template-columns:1fr}.spot>img{min-height:0;aspect-ratio:4/3}.spot-body{padding:22px}.spot .row .btn{flex:1}
+.journey{grid-template-columns:1fr 1fr;gap:12px}.journey li{padding:16px}
+.cta{padding:28px 22px}.cta .btn{width:100%}
+.cats{display:none}}
+@media(max-width:860px){
+.spot .row{display:grid;grid-template-columns:1fr}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.chips button{padding:9px 0}}

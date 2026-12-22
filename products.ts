@@ -12,8 +12,8 @@ export const products: Product[] = [
     image_url: chilli,
     category: 'Vegetables',
     is_available: true, // संपली तर false
-    min_order_kg: 1,
-    max_order_kg: 50,
+    min_order_kg: 50,
+    max_order_kg: 5000,
     created_at: '2026-01-01',
   },
 ];

@@ -2,7 +2,7 @@ import chilli from './chilli.jpg';
 import { Trash2 } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
-import { useCart } from './Cart';
+import { clampQty, useCart } from './Cart';
 import { useCatalog } from './Catalog';
 import { useSeo } from './useSeo';
 import { money, orderTotal } from './format';
@@ -13,7 +13,7 @@ export default function CartPage() {
   const { products, loading } = useCatalog();
   const lines = items.flatMap((i) => {
     const p = products.find((x) => x.id === i.productId);
-    return p ? [{ p, quantity: i.quantity, name: p.name, price: p.price_per_kg }] : [];
+    return p ? [{ p, quantity: clampQty(p, i.quantity), name: p.name, price: p.price_per_kg }] : [];
   });
   const total = orderTotal(lines);
 
@@ -37,9 +37,9 @@ export default function CartPage() {
             <div>{money(p.price_per_kg)}</div>
           </div>
           <div className="stepper">
-            <button aria-label="Decrease" onClick={() => setQty(p, quantity - 1)}>−</button>
+            <button aria-label="Decrease" onClick={() => setQty(p, quantity - 10)}>−</button>
             <b>{quantity} KG</b>
-            <button aria-label="Increase" onClick={() => setQty(p, quantity + 1)}>+</button>
+            <button aria-label="Increase" onClick={() => setQty(p, quantity + 10)}>+</button>
           </div>
           <b>{p.price_per_kg === null ? '—' : money(p.price_per_kg * quantity)}</b>
           <button className="icon" aria-label={`Remove ${p.name}`} onClick={() => remove(p.id)}>

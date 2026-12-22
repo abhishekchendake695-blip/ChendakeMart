@@ -18,7 +18,7 @@ const reasons = [
 ] as const;
 
 const journey = [
-  ['Choose', 'Pick how many KG you need.'],
+  ['Choose', 'Pick your quantity, 50 KG or more.'],
   ['Confirm', 'Send the order on WhatsApp. We reply with price and delivery details.'],
   ['Harvest', 'Your chillies are picked and sorted.'],
   ['Deliver', 'Fresh produce reaches your doorstep.'],
@@ -35,7 +35,7 @@ function Spotlight({ p }: { p: Product }) {
   const { add } = useCart();
   const toast = useToast();
   const [qty, setQty] = useState(p.min_order_kg);
-  const choices = [...new Set([1, 2, 5, 10].map((n) => clampQty(p, n)))];
+  const choices = [...new Set([50, 100, 200, 500].map((n) => clampQty(p, n)))];
   return (
     <div className="spot">
       <img src={p.image_url} alt={p.name} loading="lazy" />

@@ -34,9 +34,9 @@ export default function ProductDetails() {
           <>
             <p>Order {p.min_order_kg}–{maxQty(p)} KG</p>
             <div className="stepper">
-              <button aria-label="Decrease" onClick={() => setQty(clampQty(p, q - 1))}>−</button>
+              <button aria-label="Decrease" onClick={() => setQty(clampQty(p, q - 10))}>−</button>
               <b>{q} KG</b>
-              <button aria-label="Increase" onClick={() => setQty(clampQty(p, q + 1))}>+</button>
+              <button aria-label="Increase" onClick={() => setQty(clampQty(p, q + 10))}>+</button>
             </div>
             <div className="row">
               <button className="btn" onClick={() => { add(p, q); toast('Added to cart'); }}>

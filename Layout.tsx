@@ -62,7 +62,7 @@ export function Layout() {
 
   return (
     <>
-      <div className="notice"><Leaf size={14} /> Direct from our farm · Order easily on WhatsApp</div>
+      <div className="notice"><Leaf size={14} /> Direct from our farm · Minimum order 50 KG</div>
       <header>
         <div className="wrap top">
           <Logo />

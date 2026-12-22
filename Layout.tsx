@@ -1,11 +1,11 @@
 import favicon from './favicon.svg';
-import { Home, LayoutGrid, Leaf, Menu, Store, Moon, Search, ShoppingCart, Sun, X } from 'lucide-react';
+import { Home, LayoutGrid, Leaf, Menu, Store, Moon, Search, ShoppingCart, Sun, X, Phone } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { useEffect, useState, type FormEvent } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useCart } from './Cart';
 import { useCatalog } from './Catalog';
-import { waLink } from './format';
+import { callLink, waLink } from './format';
 
 const links = [
   ['/', 'Home'],
@@ -76,6 +76,9 @@ export function Layout() {
           <button className="icon" aria-label="Toggle theme" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>
             {theme === 'light' ? <Moon size={20} /> : <Sun size={20} />}
           </button>
+          <a href={callLink} className="icon" aria-label="Call us">
+            <Phone size={20} />
+          </a>
           <Link to="/cart" className="icon cart" aria-label={`Cart, ${items.length} items`}>
             <ShoppingCart size={20} />
             <i>{items.length}</i>
@@ -117,6 +120,7 @@ export function Layout() {
         <NavLink to="/" end><Home size={21} />Home</NavLink>
         <NavLink to="/shop"><Store size={21} />Shop</NavLink>
         <NavLink to="/cart"><ShoppingCart size={21} />Cart ({items.length})</NavLink>
+        <a href={callLink}><Phone size={21} />Call</a>
         <a className="dock-wa" href={waLink('Hello ChendakeMart, I want to place an order.')} target="_blank" rel="noreferrer"><FaWhatsapp size={22} />WhatsApp</a>
       </div>
 

@@ -1,6 +1,6 @@
 import chilli from './chilli.jpg';
 import { useState } from 'react';
-import { ArrowRight, Leaf, ShoppingCart, Sprout, Truck, Wheat } from 'lucide-react';
+import { ArrowRight, Leaf, Phone, ShoppingCart, Sprout, Truck, Wheat } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import { canOrder, clampQty, useCart } from './Cart';
@@ -9,7 +9,7 @@ import { ProductGrid } from './ProductCard';
 import { useToast } from './Toast';
 import type { Product } from './types';
 import { useSeo } from './useSeo';
-import { money, waLink } from './format';
+import { callLink, money, waLink } from './format';
 
 const reasons = [
   [Sprout, 'Our own farm', 'We grow what we sell.'],
@@ -89,6 +89,7 @@ export default function Home() {
               <a className="btn glass" href={waLink('Hello ChendakeMart, I want to order fresh green chillies.')} target="_blank" rel="noreferrer">
                 <FaWhatsapp size={19} /> Order on WhatsApp
               </a>
+              <a className="btn glass" href={callLink}><Phone size={18} /> Call करा</a>
             </div>
           </div>
           <div className="hero-art">

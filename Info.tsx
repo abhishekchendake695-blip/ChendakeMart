@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useCatalog } from './Catalog';
 import { useSeo } from './useSeo';
-import { waLink } from './format';
+import { callLink, waLink } from './format';
 
 function Page({ title, children }: { title: string; children: ReactNode }) {
   useSeo(title, `${title} – ChendakeMart`);
@@ -34,6 +34,7 @@ export function Contact() {
       <a className="btn wa" href={waLink('Hello ChendakeMart, I have a question.')} target="_blank" rel="noreferrer">
         <FaWhatsapp size={19} /> Chat on WhatsApp
       </a>
+      <p><a className="btn" href={callLink}>Call: 9623616575</a></p>
       {settings.farm_address && <p><b>Farm address:</b> {settings.farm_address}</p>}
     </Page>
   );

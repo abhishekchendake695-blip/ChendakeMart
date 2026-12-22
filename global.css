@@ -165,3 +165,11 @@ footer{margin-top:24px}
 @media(max-width:860px){
 .spot .row{display:grid;grid-template-columns:1fr}
 .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.chips button{padding:9px 0}}
+
+/* ---------- call button + easy order form ---------- */
+.order{max-width:520px}.order h1{text-align:center;font-size:1.9rem}
+.order-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 16px 40px #0b4d2c14}
+.order .field{font-size:1rem}.order input,.order select{font-size:17px;padding:14px;border-radius:12px}
+.order .btn.wide{padding:15px;font-size:1.05rem}.order .call{margin-top:10px}
+.dock{grid-template-columns:repeat(5,1fr)}
+@media(max-width:860px){.dock{grid-template-columns:repeat(5,1fr)}.top .icon{padding:6px}.logo{font-size:1.2rem}}

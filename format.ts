@@ -34,7 +34,7 @@ export function orderMessage(
     '',
     `Total Amount: ${total === null ? 'Please confirm' : money(total)}`,
     `Payment: ${{ whatsapp: 'Confirm on WhatsApp', cod: 'Cash on Delivery', upi: 'UPI (not yet verified)' }[payment]}`,
-    `Delivery Address: ${c.address}, ${c.city}, Dist. ${c.district} - ${c.pincode}`,
+    `Delivery Address: ${[c.address.trim(), c.city.trim()].filter(Boolean).join(', ')}`,
     `Additional Instructions: ${c.notes || '-'}`,
   ].join('\n');
 }
@@ -43,11 +43,10 @@ export type Errors = Partial<Record<keyof Customer, string>>;
 
 export function validateCustomer(c: Customer): Errors {
   const e: Errors = {};
-  if (c.name.trim().length < 2) e.name = 'Enter your full name';
-  if (!/^[6-9]\d{9}$/.test(c.phone)) e.phone = 'Enter a 10-digit mobile number';
-  if (c.address.trim().length < 8) e.address = 'Enter the complete address';
-  if (!c.city.trim()) e.city = 'Enter village or city';
-  if (!c.district.trim()) e.district = 'Enter district';
-  if (!/^\d{6}$/.test(c.pincode)) e.pincode = 'Enter a 6-digit pincode';
+  if (c.name.trim().length < 2) e.name = 'नाव लिहा';
+  if (!/^[6-9]\d{9}$/.test(c.phone)) e.phone = '10 अंकी मोबाईल नंबर लिहा';
+  if (!c.city.trim()) e.city = 'गाव किंवा शहर लिहा';
   return e;
 }
+
+export const callLink = `tel:+${config.whatsapp}`;
